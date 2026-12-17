@@ -1,0 +1,37 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Build / IDE
+build/
+cmake-build-*/
+.idea/
+.vscode/
+*.code-workspace
+
+# Secrets / local creds
+secrets/
+secrets.h
+**/secrets.*
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.swp
+
+# Python scratch / agent helpers (not firmware)
+__pycache__/
+*.pyc
+_patch_*.py
+_write_*.py
+_prove_*.py
